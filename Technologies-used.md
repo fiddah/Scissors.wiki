@@ -1,1 +1,0 @@
-Python/CSS/HTML/JavaScript/Flask/SQL
